@@ -1,0 +1,28 @@
+<!-- Login Page -->
+<div id="loginPage" class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="text-center mb-4">Login to EcoFinds</h3>
+                    <div id="loginError" class="alert alert-danger" style="display:none"></div>
+                    <form onsubmit="login(event)" id="loginForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Email or Username" id="loginEmailOrUsername" required>
+                            <div class="invalid-feedback"></div>
+                        </div>
+                        <div class="mb-3 password-container">
+                            <input type="password" class="form-control" placeholder="Password (min 6 chars)" id="loginPassword" minlength="6" required>
+                            <span class="password-toggle" onclick="togglePassword('loginPassword', this)" style="display:none">👁️</span>
+                            <div class="invalid-feedback"></div>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Login</button>
+                    </form>
+                    <p class="text-center mt-3">
+                        <a href="#" onclick="event.preventDefault(); showPage('signup')">Don't have an account? Sign up</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
